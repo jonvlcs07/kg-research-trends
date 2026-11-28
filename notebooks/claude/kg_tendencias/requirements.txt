@@ -1,0 +1,10 @@
+# núcleo
+numpy>=1.26
+pandas>=2.2
+networkx>=3.7        # leiden_communities nativo (testado na 3.7)
+scikit-learn>=1.4
+scipy>=1.11
+matplotlib>=3.8
+# notebooks e testes
+jupyterlab>=4
+pytest>=8

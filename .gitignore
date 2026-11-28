@@ -1,0 +1,65 @@
+# ---------------------------------------------------------------- segredos
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------- exceções ao ~/.gitignore_global
+# O .gitignore global ignora `__init__.py` e pastas `data/`; aqui eles voltam
+# (o pacote precisa do __init__.py, e a estrutura de data/ vai com .gitkeep).
+!__init__.py
+!data/
+
+# ---------------------------------------------------------------- dados
+# Só a estrutura de pastas vai para o git (.gitkeep); os dados ficam locais.
+data/*
+!data/raw/
+!data/processed/
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+outputs/figures/*
+outputs/tables/*
+!outputs/figures/.gitkeep
+!outputs/tables/.gitkeep
+
+# Formatos de dados em qualquer pasta (segurança extra)
+*.parquet
+*.jsonl
+*.jsonl.gz
+*.pkl
+*.pickle
+*.feather
+*.h5
+*.zip
+*.tmp
+
+# Artefatos gerados pelos notebooks de kg_tendencias
+notebooks/claude/kg_tendencias/artefatos/
+
+# ---------------------------------------------------------------- logs
+logs/
+*.log
+
+# ---------------------------------------------------------------- python / ambiente
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------- jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# ---------------------------------------------------------------- editores / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~
+.claude/settings.local.json
